@@ -160,18 +160,9 @@ Responsive personal portfolio website showcasing technical skills, projects, ach
 
 <img src="assets/zone-stats.svg" width="100%" alt="GitHub Stats from the Deep" />
 
-<div align="center">
-
-<img height="200" src="assets/stats-card.svg" alt="GitHub stats" />
-<img height="200" src="assets/langs-card.svg" alt="Top languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=Rashi-More&hide_border=true&background=010814&ring=00b4d8&fire=48cae4&currStreakNum=caf0f8&currStreakLabel=48cae4&sideNums=90e0ef&sideLabels=48cae4&dates=5e8fa8&border=03254c" alt="GitHub streak" />
 
 <br/><br/>
-
-<img src="assets/activity-graph.svg" width="95%" alt="Contribution graph" />
 
 </div>
 
