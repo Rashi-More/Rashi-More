@@ -1,8 +1,8 @@
-<div align="center">
-
 # Rashi More
 
-**Software Developer | Artificial Intelligence &amp; Data Science | Cybersecurity**
+<div align="center">
+
+**Software Developer | Artificial Intelligence & Data Science | Cybersecurity**
 
 </div>
 
@@ -10,20 +10,20 @@
 
 <div align="center">
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-2C3E50?style=flat-square&color=41618c)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-2C3E50?style=flat-square&color=41618c)
-![Data Science](https://img.shields.io/badge/Data%20Science-2C3E50?style=flat-square&color=41618c)
-![Full Stack](https://img.shields.io/badge/Full--Stack%20Development-2C3E50?style=flat-square&color=41618c)
-![Open Source](https://img.shields.io/badge/Open%20Source-2C3E50?style=flat-square&color=41618c)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-41618c?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-41618c?style=flat-square)
+![Data Science](https://img.shields.io/badge/Data%20Science-41618c?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software%20Development-41618c?style=flat-square)
+![Open Source](https://img.shields.io/badge/Open%20Source-41618c?style=flat-square)
 
 </div>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2C3E50?style=for-the-badge&logo=firefox&logoColor=white&color=1B2A41)](https://rashi-more.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2C3E50?style=for-the-badge&logo=linkedin&logoColor=white&color=1B2A41)](https://www.linkedin.com/in/rashi-more-793208307/)
-[![Email](https://img.shields.io/badge/Email-2C3E50?style=for-the-badge&logo=gmail&logoColor=white&color=1B2A41)](mailto:rmrashi197@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-2C3E50?style=for-the-badge&logo=github&logoColor=white&color=1B2A41)](https://github.com/Rashi-More)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1B2A41?style=for-the-badge&logo=firefox&logoColor=white)](https://rashi-more.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1B2A41?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rashi-more-793208307/)
+[![Email](https://img.shields.io/badge/Email-1B2A41?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rmrashi197@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-1B2A41?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rashi-More)
 
 </div>
 
@@ -33,23 +33,29 @@
 
 ## Professional Summary
 
-Software developer specializing in Artificial Intelligence, Data Science, and Cybersecurity, with a strong foundation in full-stack development. Experienced in delivering functional solutions through hackathons, academic projects, and open-source contributions. Committed to writing secure, maintainable code and continuously expanding technical expertise.
+Artificial Intelligence and Data Science undergraduate with a strong foundation in Python, Java, SQL, and software development. Experienced in developing Android applications, responsive websites, and AI-powered solutions. Familiar with data analysis, visualization, computer vision, Firebase, and business intelligence tools. Passionate about solving real-world problems through technology, collaborating on innovative projects, and continuously improving technical skills.
 
-**Focus Areas:** Artificial Intelligence · Data Science · Software Development · Java Development · Web Development · Cybersecurity · Open Source
+**Focus Areas:** Artificial Intelligence · Data Science · Software Development · Java Development · Web Development · Cybersecurity · Computer Vision
 
 ---
 
-## Core Competencies
+## Technical Skills
 
 | Category | Technologies |
 |---|---|
-| **Languages** | Java, JavaScript, Python, SQL, HTML, CSS |
-| **Databases** | MySQL |
-| **Tools & Platforms** | Git, GitHub, VS Code, IntelliJ IDEA |
+| **Programming Languages** | Python, Java, JavaScript, SQL |
+| **Web Technologies** | HTML, CSS |
+| **Data Science** | Data Analysis, Data Visualization |
+| **BI & Visualization** | Power BI, Tableau, Microsoft Excel |
+| **Mobile App Development** | Android Studio |
+| **Backend & Database** | Firebase, Firestore, Firebase Authentication, MySQL |
+| **Payment Integration** | Razorpay |
+| **Development Tools** | VS Code, IntelliJ IDEA, Android Studio |
+| **Version Control** | Git, GitHub |
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=java,python,js,html,css,mysql,git,github,vscode,idea&theme=light)
+![Skills](https://skillicons.dev/icons?i=python,java,js,html,css,mysql,firebase,git,github,vscode,idea&theme=light)
 
 </div>
 
@@ -57,63 +63,98 @@ Software developer specializing in Artificial Intelligence, Data Science, and Cy
 
 ## Education
 
-**Bachelor of Engineering (B.E.), Artificial Intelligence & Data Science**
-SIES Graduate School of Technology (SIES GST) — Expected Graduation: 2028
+**Bachelor of Engineering (B.E.) – Artificial Intelligence & Data Science**
+
+SIES Graduate School of Technology (SIES GST), Navi Mumbai  
+2025 – 2028 | **SGPA: 9.73 / 10**
+
+**Diploma – Computer Science & Engineering**
+
+Navjeevan Education Society's Polytechnic  
+2022 – 2025 | **89.71%**
+
+**Secondary School Certificate (SSC)**
+
+SS High School & Junior College  
+2022 | **86.40%**
 
 ---
 
-## Experience
+## Internship Experience
 
-Currently pursuing undergraduate studies while actively building industry-relevant experience through hackathons, team-based projects, and independent development work.
+**Python Coding Essentials Intern | Resonit**
+
+*May 2024 – July 2024*
+
+- Developed practical knowledge of Python programming, Object-Oriented Programming (OOP), and file handling.
+- Completed hands-on coding exercises and programming assignments.
+- Strengthened logical thinking and problem-solving skills through practical implementation.
 
 ---
 
 ## Project Portfolio
 
-### StudyGuard
-Productivity application that detects distractions using a browser extension paired with desktop-side communication.
-- **Technologies:** JavaScript, Browser Extension, Desktop Application
-- **Role:** Sole Developer
+### SkyGuard AI – AI-Powered Drone Construction Safety
 
-### Support Chatbot
-Java-based NLP chatbot delivered through a web interface.
-- **Technologies:** Java, HTML, CSS, JavaScript
-- **Role:** Sole Developer
+AI-powered autonomous drone safety audit system designed to identify construction-site hazards using computer vision.
 
-### Portfolio Website
-Personal portfolio site presenting projects and achievements.
-- **Technologies:** HTML, CSS, JavaScript
-- **Role:** Sole Developer
+- Integrates YOLO and OpenCV for real-time hazard detection.
+- Uses PX4/Pixhawk for drone simulation and autonomous flight workflows.
+- Focuses on detecting safety violations and improving construction-site monitoring.
 
-### Student Form Management System
-Java Servlet-based web application with backend data storage.
-- **Technologies:** Java Servlets, HTML, CSS, MySQL
-- **Role:** Sole Developer
+**Technologies:** Python, YOLO, OpenCV, Computer Vision, PX4, Pixhawk
 
-### IntrusionX AI
-AI-powered cybersecurity solution developed for the REDACT 2025 Hackathon.
-- **Technologies:** AI, Python, Machine Learning, Web Technologies
-- **Role:** Team Member / Developer
+### E-Art Gallery App
 
-### Clear-Vault
-Secure data-wiping and digital certificate generation system for verified deletion of digital assets.
-- **Technologies:** Java, Security, File Management
-- **Role:** Developer
+Android-based e-art gallery application that allows artists to showcase and sell their artwork.
 
-### Credify
-Solution developed during TechSprint addressing real-world challenges through software innovation.
-- **Role:** Team Member / Developer
+- Implemented Firebase Authentication for user authentication.
+- Used Firebase Firestore for database management and artwork information.
+- Integrated Razorpay for payment processing.
+- Developed artwork management functionality for the application.
+
+**Technologies:** Java, Android Studio, Firebase Firestore, Firebase Authentication, Razorpay
+
+### Personal Portfolio Website
+
+Responsive personal portfolio website showcasing technical skills, projects, achievements, and professional information.
+
+- Designed and developed a responsive website.
+- Organized projects and technical information into an accessible interface.
+- Deployed using GitHub Pages.
+
+**Technologies:** HTML, CSS, JavaScript, GitHub Pages
 
 ---
 
-## Achievements
+## Certifications
 
-| Recognition | Event |
+| Certification | Score | Duration |
+|---|---:|---|
+| **NPTEL – Mobile Virtual Reality and Artificial Intelligence** | Elite – 85% | Aug–Sep 2026 |
+| **NPTEL – Fundamental Algorithms: Design and Analysis** | 58% | Jan–Feb 2026 |
+
+---
+
+## Achievements & Competitions
+
+| Achievement | Event / Organization |
 |---|---|
-| 1st Runner-Up | National Level Hackathon — Samved |
-| Top 10 Finalist | TechSprint — Credify |
-| Participant | REDACT 2025 Hackathon — IntrusionX AI |
-| Active Contributor | Open Source Community |
+| **First Prize Winner** | Cognition 2026 – Project Presentation Competition, SIES GST |
+| **Certificate of Participation** | Internal Smart India Hackathon (SIH) 2026, SIES GST |
+| **Certificate of Participation** | Ideathon 2026, Vasantdada Patil Pratishthan's College of Engineering and Visual Arts |
+
+---
+
+## Soft Skills
+
+- Problem Solving
+- Teamwork and Collaboration
+- Communication
+- Time Management
+- Multitasking
+- Attention to Detail
+- Adaptability and Continuous Learning
 
 ---
 
@@ -121,7 +162,7 @@ Solution developed during TechSprint addressing real-world challenges through so
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Rashi__R__More-2C3E50?style=for-the-badge&logo=leetcode&logoColor=white&color=1B2A41)](https://leetcode.com/Rashi_R_More)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Rashi__R__More-1B2A41?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/Rashi_R_More)
 
 </div>
 
@@ -129,28 +170,33 @@ Solution developed during TechSprint addressing real-world challenges through so
 
 ## Current Focus
 
-- Contributing to open-source projects
-- Advancing skills in JavaScript and Spring Boot
-- Deepening expertise in Artificial Intelligence, Machine Learning, Cybersecurity, and Full-Stack Development
+- Strengthening Data Structures and Algorithms.
+- Improving Python, SQL, and Java programming skills.
+- Learning Artificial Intelligence and Machine Learning concepts.
+- Exploring Cybersecurity and AI-based security solutions.
+- Building practical software and data-driven projects.
+- Participating in hackathons and open-source contributions.
 
 ---
 
 ## Open To
 
-Software Engineering Internships · AI/ML Internships · Java Backend Developer Roles · Full-Stack Development Roles · Cybersecurity Projects · Open Source Collaboration
+Software Engineering Internships · AI/ML Internships · Data Science Internships · Java Development · Web Development · Cybersecurity Projects · Open Source Collaboration
 
 ---
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2C3E50?style=for-the-badge&logo=firefox&logoColor=white&color=1B2A41)](https://rashi-more.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2C3E50?style=for-the-badge&logo=linkedin&logoColor=white&color=1B2A41)](https://www.linkedin.com/in/rashi-more-793208307/)
-[![Email](https://img.shields.io/badge/Email-2C3E50?style=for-the-badge&logo=gmail&logoColor=white&color=1B2A41)](mailto:rmrashi197@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-2C3E50?style=for-the-badge&logo=github&logoColor=white&color=1B2A41)](https://github.com/Rashi-More)
-[![LeetCode](https://img.shields.io/badge/LeetCode-2C3E50?style=for-the-badge&logo=leetcode&logoColor=white&color=1B2A41)](https://leetcode.com/Rashi_R_More)
+### Let's Connect!
 
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-1B2A41?style=for-the-badge&logo=firefox&logoColor=white)](https://rashi-more.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1B2A41?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rashi-more-793208307/)
+[![Email](https://img.shields.io/badge/Email-1B2A41?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rmrashi197@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-1B2A41?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rashi-More)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1B2A41?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/Rashi_R_More)
 
 <hr style="height:4px;border:none;background:linear-gradient(90deg,#8FA8BF,#1B2A41);border-radius:2px;" />
 
-add nice animated header and githup profile match with the header-pixel-girl image add cute cat roaming here and there
+**"Where AI Meets Security, Code Becomes Impact."**
+
+</div>
